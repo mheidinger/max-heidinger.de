@@ -1,11 +1,4 @@
-.drone.yml
-.gitignore
 .git/
+.github/
 .zed/
 node_modules/
-.dockerignore
-Dockerfile
-pnpm-lock.json
-package.json
-README.md
-renovate.json
